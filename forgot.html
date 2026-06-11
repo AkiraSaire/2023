@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forgot Password</title>
+    <link rel="stylesheet" href="form.css" />
+    <link rel="icon" href="./pic/mnhs-removebg-preview.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script text="text/javascript" src="for.js"></script>
+    </head>
+<body>
+    <div class="content">
+        <div class="front">
+          <h1 class="tnt">MNHS</h1>
+          <p>The ONE MNHS Learning Model strengthens Malabonian's existing blended learning mode that combines independent online learning at home via the eLMS.</p>
+        </div>
+  
+        <div class="container">
+          <div class="con2">
+          <div class="con1">
+            <img src="./pic/mnhs-removebg-preview.png" alt="School Logo" />
+          </div>
+          </div>
+          <div class="poi">
+          <h1>Forgot Password</h1>
+          <form id="register" method="get" >
+            
+            <p><b>Please enter your email address:</b></p>
+            <label for="email">Email</label>
+            <i class="fas fa-envelope input-icon"></i>
+            <input 
+            type="email" 
+            id="email"
+            placeholder="Email" class="email" required> <br>
+            <button type="button" onclick="sendCode()">Send Verification Code</button>
+     
+
+            <div id="code-section" style="display:none;">
+                <p><b>A verification code has been sent to your email.</b></p>
+                <p><b>Please enter the code below:</b></p>
+                <i class="fa-solid fa-user-shield"></i>
+                <input type="text" name="verification code" placeholder=" verification code" id="code">
+                <button type="button" onclick="checkCode()">Verify Code</button>
+             <br>
+            </div>
+
+            <div id="password-section" style="display:none;">
+            <label for="password">Password</label>
+            <i class="fa-solid fa-lock"></i>
+            <input
+            
+              type="password"
+              id="password"
+              name="password"
+              required
+              placeholder="Reset your password">
+              <button type="button" onclick="resetPassword()">Reset Password</button>
+              <br>
+          </div>
+          <div id="message"></div>
+     
+  
+            <p class="pie">Already forgot password?
+      
+              <a href="log.html">Login</a> </p>
+          </form>
+        </div>
+      </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,95 @@
+body {
+	margin: 0;
+	padding: 0;
+	font-family: Arial, sans-serif;
+}
+
+header {
+	background-color: #333;
+	color: #fff;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 20px;
+}
+
+.logo {
+	display: flex;
+	align-items: center;
+}
+
+.logo img {
+	width: 50px;
+	height: 50px;
+	margin-right: 10px;
+}
+
+nav ul {
+	list-style: none;
+	display: flex;
+}
+
+nav li {
+	margin-right: 20px;
+}
+
+nav a {
+	color: #fff;
+	text-decoration: none;
+	font-size: 18px;
+}
+
+nav a:hover {
+	text-decoration: underline;
+}
+
+main {
+	max-width: 1200px;
+	margin: 0 auto;
+}
+
+.cover {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background: url("./pic/outside.jpg") no-repeat center center fixed;
+	background-size: cover;
+	height: 500px;
+	position: relative;
+}
+
+.cover-text {
+	max-width: 40%;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	text-align: center;
+	color: #fff;
+}
+
+.cover-text h2 {
+	font-size: 40px;
+	margin-bottom: 20px;
+}
+
+.cover-text p {
+	font-size: 18px;
+	line-height: 1.5;
+	margin-bottom: 20px;
+}
+
+.cover-text button {
+	background-color: #333;
+	color: #fff;
+	padding: 10px 20px;
+	border: none;
+	border-radius: 5px;
+	font-size: 16px;
+	cursor: pointer;
+}
+
+.cover-text button:hover {
+	background-color: #fff;
+	color: #333;
+}

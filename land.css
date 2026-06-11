@@ -1,0 +1,383 @@
+*{
+    scroll-behavior: smooth ;
+    outline: none;
+}
+::-webkit-scrollbar {
+    width: 0;
+}
+body {
+    margin: 0;
+    height: 100%;
+    width: 100vw;
+    overflow-x: hidden;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+.header {
+    text-align: center;
+    width: 100vw;
+    background-color:  green;
+    color: white;
+    padding: 5px 0px 5px 0px;
+    height: 110px;
+    position: sticky;
+}
+
+
+.logo {
+ 
+    width: 20%;
+    height: 20%;
+    margin-top: 10px;
+    margin-left: 60px;
+    display: flex;
+    align-items: center;
+    padding-top: -2px;
+   
+}
+.mnhs {
+    height: 80px;
+    width: auto;
+    margin-top: 60px;
+}
+
+ul {
+    list-style-type: none;
+}
+li a{
+    float: right;
+    display: inline;
+    padding: 40px 27px 35px 25px;
+    text-decoration: none;
+    margin-top: -44px;
+    color: white;
+    font-size: 1.1em;
+    transition: .4s;
+    font-weight: 680;
+    border-radius: 5px 5px 5px 5px;
+}
+
+li a:hover {
+ 
+    background-image: linear-gradient(transparent, #FFDB58, rgb(245, 250, 245));
+    color: green;
+}
+
+li a:active {
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    
+}
+
+.pic {
+    margin-top:-2vh;
+        width:100vw;
+        Height:100vh;
+        background-image:url('./pic/outside.jpg');
+        background-color: whitesmoke;
+        background-blend-mode: multiply;
+        box-shadow: 20px;
+        background-size:cover;
+    
+        background-repeat: no-repeat;
+        position: relative;
+        background-color: whitesmoke;
+}
+
+.main {
+    max-width: 40%;
+	position: absolute;
+	top: 40%;
+	left: 37vw;
+	transform: translate(-79%, -50%);
+	text-align: left;
+	color: #fff;
+}
+
+
+.main h2 {
+    font-size: 40px;
+	margin-bottom: 20px;
+    display: inline-block;
+    text-decoration: underline;
+}
+
+.main p {
+  font-size: 18px;
+	line-height: 1.5;
+  letter-spacing: 1.5;
+	margin-bottom: 20px;
+}
+
+.read-btn {
+    background-color: green;
+	color: #fff;
+	padding: 10px 20px;
+	border: none;
+	border-radius: 5px;
+	font-size: 16px;
+	cursor: pointer;
+}
+
+.read-btn:hover {
+    background-color: #fff;
+	color: green;
+}
+
+
+
+.col {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to right, white, transparent);
+    font-size: 20px;
+    font-weight: bolder;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 15vh;
+    transition: .5s;
+
+}
+
+.col:hover {
+    background-image: linear-gradient(to right, yellow, transparent);
+}
+
+.programs {
+    
+    background-blend-mode: multiply;
+    background-size: cover;
+    background-color: rgb(91, 172, 91);
+    width: 100vw;
+    height: auto;
+    padding-bottom: 20px;
+    margin-top: -3vh;
+
+  
+    
+
+}
+
+.club {
+    color: white;
+    font-size: 70px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: green;
+    padding-top: 15vh;
+    padding-bottom: 10vh;
+    padding-left: 10vw;
+    margin-top: -5vh;
+}
+
+.icons {
+    width: 25vw;
+    height: auto;
+    border-radius: 50%;
+
+}
+
+
+.info1 {
+    color: black;
+    text-align: left;
+    padding-left: 5vw;
+   
+}
+
+.hashira {
+  font-weight: 700;
+  font-size: 28px;
+}
+
+
+
+
+.tag{
+  text-align: right;
+  margin-right: 10vw;
+  font-size: 90px;
+}
+
+.hist{
+  color: green;
+  text-align: justify;
+  padding: 0px 10vw 0px 10vw;
+  font-size:45px;
+}
+
+
+
+
+
+.footer-all {
+    background: rgb(14, 103, 14);
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.12);
+    box-sizing: border-box;
+    width: 100%;
+    text-align: left;
+    font: bold 16px sans-serif;
+    padding: 55px 50px;
+    margin-top: -20px;
+  }
+  
+  .footer-all .footer-left,
+  .footer-all .footer-center,
+  .footer-all .footer-right {
+    display: inline-block;
+    vertical-align: top;
+  }
+  
+  /* Footer left */
+  
+  .footer-all .footer-left {
+    width: 25%;
+  }
+  
+  /* The company logo */
+  
+  .footer-all h3 {
+    color: #ffffff;
+    font: normal 38px "Open Sans", cursive;
+    margin: 0;
+  }
+  
+  .footer-all h3 span {
+    color: lightseagreen;
+  }
+  
+  /* Footer links */
+  
+  .footer-all .footer-links {
+    color: #ffffff;
+    margin: 20px 0 12px;
+    padding: 0;
+  }
+  
+  .footer-all .footer-links a {
+    display: inline-block;
+    line-height: 1.8;
+    font-weight: 400;
+    text-decoration: none;
+    color: inherit;
+    transition: 0.5s;
+  }
+  .footer-links a:hover {
+    background-color: white;
+    color: #062563;
+    padding: 5px 12px 5px 7px;
+    border-radius: 5px;
+  }
+  .footer-all .footer-cmu-name {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: normal;
+    margin: 0;
+    text-align: right;
+  }
+  
+  /* Footer Center */
+  
+  .footer-all .footer-center {
+    width: 40%;
+    padding-left: 3%;
+    text-align: center;
+  }
+  
+  .footer-all .footer-center i {
+    background-color: #33383b;
+    color: #ffffff;
+    font-size: 25px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 42px;
+    margin: 10px 15px;
+    vertical-align: middle;
+  }
+  
+  .footer-all .footer-center i.fa-envelope {
+    font-size: 17px;
+    line-height: 38px;
+    text-decoration: none;
+    color: white;
+  }
+  
+  .footer-all .footer-center p {
+    display: inline-block;
+    color: #ffffff;
+    font-weight: 400;
+    vertical-align: middle;
+    margin: 0;
+  }
+  
+  .footer-all .footer-center p span {
+    display: block;
+    font-weight: normal;
+    font-size: 14px;
+    line-height: 2;
+  }
+  
+  .footer-all .footer-center p a {
+    color: lightseagreen;
+    text-decoration: none;
+  }
+  
+  .footer-all .footer-links a:before {
+    content: "|";
+    font-weight: 300;
+    font-size: 20px;
+    left: 0;
+    color: #fff;
+    display: inline-block;
+    padding-right: 5px;
+  }
+  
+  .footer-all .footer-links .link-1:before {
+    content: none;
+  }
+  
+  /* Footer Right */
+  
+  .footer-all .footer-right {
+    width: 30%;
+    text-align: right;
+  }
+  
+  .footer-all .footer-company-about {
+    line-height: 20px;
+    color: rgb(213, 197, 197);
+    font-size: 13px;
+    font-weight: normal;
+    margin: 0;
+  }
+  
+  .footer-all .footer-company-about span {
+    display: block;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  /*
+  .footer-all .footer-icons {
+    margin-top: 25px;
+    margin-left: 40px;
+  }
+  
+  .footer-all .footer-icons a {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    background-color: #33383b;
+    border-radius: 2px;
+    font-size: 20px;
+    color: #ffffff;
+    text-align: center;
+    line-height: 35px;
+    margin-right: 3px;
+    margin-bottom: 5px;
+  }
+*/

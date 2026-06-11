@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Payslip</title>
+    <style>
+      /* CSS styles for the print page */
+      body {
+        font-family: Arial, sans-serif;
+        font-size: 12px;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+      }
+      th, td {
+        border: 1px solid #ddd;
+        padding: 8px;
+        text-align: left;
+      }
+      th {
+        background-color: #f2f2f2;
+      }
+      .payslip-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 10px;
+      }
+      .payslip-header h3 {
+        margin: 0;
+      }
+      .payslip-header button {
+        background-color: #4CAF50;
+        border: none;
+        color: white;
+        padding: 8px 12px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 12px;
+        margin: 4px 2px;
+        cursor: pointer;
+        border-radius: 4px;
+      }
+    </style>
+    <link rel="stylesheet" href="payrl.js">
+  </head>
+  <body>
+    <div class="payslip">
+      <div class="payslip-header">
+        <h3>Payslip</h3>
+      </div>
+      <div class="payslip-content">
+        <table>
+          <tr>
+            <th>Employee Name</th>
+            <td id="employee-name">{{employeeName}}</td>
+          </tr>
+          <tr>
+            <th>Employee ID</th>
+            <td>{{employeeId}}</td>
+          </tr>
+          <tr>
+            <th>Hour Worked</th>
+            <td>{{hourWorked}}</td>
+          </tr>
+          <tr>
+            <th>Annual Salary</th>
+            <td>{{annualSalary}}</td>
+          </tr>
+          <tr>
+            <th>Gross Pay</th>
+            <td>{{grossPay}}</td>
+          </tr>
+          <tr>
+            <th>SSS</th>
+            <td>{{sss}}</td>
+          </tr>
+          <tr>
+            <th>Phil Health</th>
+            <td>{{philHealth}}</td>
+          </tr>
+          <tr>
+            <th>Pag-ibig</th>
+            <td>{{pagIbig}}</td>
+          </tr>
+          <tr>
+            <th>Total Deductions</th>
+            <td>{{totalDeductions}}</td>
+          </tr>
+          <tr>
+            <th>Net Pay</th>
+            <td>{{netPay}}</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </body>
+</html>
+<!-- 
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Payslip</title>
+    <link rel="stylesheet" type="text/css" href="pay.css">
+    <link rel="icon" href="./pic/mnhs-removebg-preview.png">
+  </head>
+  <body onload="window.print()">
+    <div class="slip">
+      <h2>Payslip</h2>
+      <div id="payslip-output"></div>
+    </div>
+  -->
+ 
+  </body>
+  <script src="payrl.js"></script>
+</html>

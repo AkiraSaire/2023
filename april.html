@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="des.css">
+</head>
+<body>
+    <main>
+        <div class="cor"></div>
+        <header>
+           <a href="#" class="logo"><img src="./pic/logo.png"></a> 
+           <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">What's New</a></li>
+            <li><a href="#">Contact</a></li>
+           </ul>
+        </header>
+        <div class="content">
+
+            <div class="textbox">
+
+                    <h1>Welcome to coffee!<br>It's<span>Starbucks</span></h1>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequuntur distinctio totam vel numquam voluptate repellendus maiores voluptatum qui reprehenderit non. Optio natus recusandae expedita! Iusto dignissimos soluta ad nostrum cupiditate?</p>
+                    <a href="#">Learn more</a>
+                    </div>
+
+                    <div class="imgbox">
+                        <img src="./pic/drinkstar.png" class="starbucks">
+                     </div>
+                </div>
+                <ul class="thor">
+                    <li><img src="./pic/thumb1.png" onclick="imgSlider('./pic/drinkstar.png');changeColorCor('#017143')"></li>
+                    <li><img src="./pic/thumb2.png" onclick="imgSlider('./pic/drinkpink.png');changeColorCor('#eb7495')"></li>
+                    <li><img src="./pic/thumb3.png" onclick="imgSlider('./pic/drinkstand.png');changeColorCor('#d752b1')"></li>
+                </ul>
+                <div>
+                <ul class="odin">
+                    <li><a href="#"><img src="./pic/facebook.png"></a></li>
+                    <li><a href="#"><img src="./pic/twitter.png"></a></li>
+                    <li><a href="#"><img src="./pic/instagram.png"></a></li>
+
+                </ul>
+                </div>
+    </main>
+    
+<main>
+    <div>
+        <p>programs/Menu</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid numquam dolorum corporis nam deleniti, ducimus distinctio dolores porro cum quam molestias iure, repellendus consectetur amet dolorem, vel magni illo illum!</p>
+    </div>
+</main>
+
+    <script type="text/javascript"> 
+    function imgSlider(anything) {
+        document.querySelector('.starbucks').src = anything;
+    }
+    
+    function changeColorCor(color) {
+        const cor = document.querySelector ('.cor');
+        cor.style.background = color;
+
+    }
+    </script>
+</body>
+</html>

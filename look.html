@@ -1,0 +1,118 @@
+<!DOCTYPE html>   
+<html>   
+<head>  
+<title> Sign in  </title>  
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>   
+Body {  
+   font-family: Calibri, Arial, sans-serif;  
+   background-image: linear-gradient(#9f00ff, #f47174);  
+   background-repeat: no-repeat;
+   background-attachment: fixed;
+}  
+button {   
+        background-image: linear-gradient( Indigo,Blue);
+        background-color: White;   
+        width: 100%;  
+        color: White;   
+        padding: 20px;   
+        margin: 10px 0px;   
+        border: none;   
+        cursor: pointer;   
+         }   
+ form {   
+        border: 3px solid #FFFF00;   
+    }   
+ input[type=text] {   
+        width: 100%;   
+        margin: 8px 0;  
+        padding: 15px 20px;   
+        display: inline-block;   
+        border: 3px solid red;   
+        box-sizing: border-box;   
+    }  
+ button:hover {   
+        opacity: 0.7;   
+    }   
+        
+ .cntr {   
+        padding: 30px;   
+        background-image: linear-gradient(#9f00ff,#f47174);  
+    }   
+ #agee {   
+        width: auto;   
+        padding: 10px 20px;  
+        margin: 10px 5px;  
+    }   
+ select {   
+        background-image: linear-gradient(#4b0082,#0000ff);
+        background-color: Violet;   
+        width: 100%;  
+        color: White;   
+        padding: 20px;   
+        margin: 10px 0px;   
+        border: none;   
+        cursor: pointer;   
+         } 
+</style>   
+</head>    
+<body>    
+    <center> <h1> WELCOME TO OUR STORE! </h1> </center>   
+    <form onsubmit="confirmInput()" action=" ">
+        <div class="cntr">   
+            <label> FULLNAME : </label> 
+            <input id="fname" type="text" placeholder="Fullname" name="Fullname" onchange=upCase() required>  
+            <label> CONTACT NUMBER : </label>
+            <input id="contact" type="text" placeholder="09***" name="09***" onchange=upCase() required>
+            <label> ADDRESS : </label>
+            <input id="Add" type="text" placeholder="Address" name="complete address" onchange=upCase() required>
+            <label> EMAIL ADDRESS : </label>
+            <input id="Email" type="text" placeholder="Email" name="email address" onchange=upCase() required>
+            <button type="SUBMIT">SUBMIT</button>   
+           
+ <label> AGE: </label>
+            <select id="agee" onchange="Age()">
+            <option value="15-17">15-17</option>
+            <option value="18-20">18-20</option>
+            <option value="21-30">21-30</option>
+            <option value="31-40">31-40</option>
+            <option value="41-50">41-50</option>
+            <option value="51-60">51-60</option>
+            <option value="61-70">61-70</option>
+            </select>
+            <br>
+            <label> GENDER: </label>
+            <input type="radio" id="GENDER" name="GENDER" value="FEMALE" onchange="Gen()">
+            <label for="GENDER">FEMALE</label>
+            <input type="radio" id="MALE" name="GENDER" value="MALE" onchange="Gen()">
+            <label for="MALE">MALE</label>
+            <input type="radio" id="GENDER" name="GENDER" value="LGBTQIA+" onchange="Gen()">
+            <label for="LGBTQIA+">LGBTQIA+</label>
+            
+        </div>   
+    </form>     
+       <script>
+           function confirmInput() {
+           fname = document.forms[0].fname.value;
+           alert("Hi " + fname + " " + "! Welcome to our store! Enjoy!");
+}
+           function Age() {
+           prefer = document.forms[0].agee.value;
+           alert("Hi you are " + prefer + "! years old");
+           
+}
+          
+           function upCase() {
+           const first = document.getElementById("fname");
+           const last = document.getElementById("sname");
+           first.value = first.value.toUpperCase();
+           last.value = last.value.toUpperCase();
+}
+           function Gen() {
+             refer = document.forms[0]. GENDER.value;
+           alert("We're glad to know your identity");
+
+}
+       </script>
+</body>     
+</html>

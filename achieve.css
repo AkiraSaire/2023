@@ -1,0 +1,87 @@
+body{
+    margin: 0;
+    overflow-x: hidden;
+}
+::-webkit-scrollbar{
+    width: 0px;
+}
+header{
+    background-color: green;
+    padding: 3vh 0 3vh 0;
+    color: white;
+    text-align: center;
+}
+.desc{
+    font-size: 40px;
+    text-align: center;
+    padding: 0px 10vw 0px 10vw;
+    margin-top: 20vh;
+}
+.cards{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 2vw;
+    margin-bottom: 10vh;
+}
+.cards2{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 1vw;
+    margin-bottom: 10vh;
+}
+.mini-image{
+    width: 28vw;
+    height: auto;
+    border: 10px solid green;
+    box-shadow: -10px 10px 1px 3px black;
+    transition: .5s;
+    
+}
+.mini-image:hover{
+    box-shadow: 0px 0px 20px 10px yellow;
+    margin-top: -4px;
+
+}
+.two-image{
+    width: 45vw;
+    height: 50vh;
+    border: 10px solid green;
+    box-shadow: -10px 10px 1px 3px black;
+    transition: .5s;
+}
+.two-image:hover{
+    box-shadow: 0px 0px 20px 10px yellow;
+    margin-top: -4px;
+
+}
+video{
+    width: 95vw;
+    height: auto;
+    border: 10px solid green;
+    border-top: 20vh solid green;
+    box-shadow: -10px 10px 1px 3px black;
+}
+hr{
+    margin-bottom: 10vh;
+}
+h2{
+    position: absolute;
+    margin-top: -102vh;
+    color: white;
+    font-size: 70px;
+}
+
+.home{
+    color: white;
+    font-size: 40px;
+    position: absolute;
+    padding: 20px;
+    margin-left: -45vw;
+    transition: .8s;
+}
+.home:hover{
+    background-color: rgba(240, 248, 255, 0.488);
+    border-radius: 20px;
+}

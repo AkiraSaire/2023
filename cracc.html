@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="form.css" />
+    <link rel="icon" href="./pic/mnhs-removebg-preview.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script type="text/javascript" src="wasp.js"></script>
+
+</head>
+    <body>
+        <div class="content">
+          <div class="front">
+            <h1 class="tnt">MNHS</h1>
+            <p>The ONE MNHS Learning Model strengthens Malabonian's existing blended learning mode that combines independent online learning at home via the eLMS.</p>
+          </div>
+    
+          <div class="container">
+            <div class="con2">
+            <div class="con1">
+              <img src="./pic/mnhs-removebg-preview.png" alt="School Logo" />
+            </div>
+            </div>
+            <div class="poi">
+            <h1>Register</h1>
+            <form id="register" method="get" >
+              <label for="username">Username</label>
+              <i class="fa-solid fa-user"></i>
+              <input 
+
+                type="text"
+                id="username"
+                name="username"
+                placeholder="Enter your username"
+                required
+                autocomplete="off"
+              />
+              <label for="password">Password</label>
+              <i class="fa-solid fa-lock"></i>
+              <input
+              
+                type="password"
+                id="password"
+                name="password"
+                required
+                placeholder="Enter your password"
+              />
+              <label for="password">Confirm Password</label>
+              <i class="fa-solid fa-lock"></i>
+            <input
+              type="password"
+              id="confirmPassword"
+              name="confirmPassword"
+              placeholder="Confirm Password"
+              required
+            />
+              <label for="email">Email</label>
+              <i class="fas fa-envelope input-icon"></i>
+              <input 
+              type="email" 
+              id="email"
+              placeholder="Email" class="email" required>
+
+
+              <label for="birthdate">birthdate</label>
+              <i class="fas fa-birthday-cake input-icon"></i>
+              <input
+                type="date"
+                id="birthdate"
+                name="birthdate"
+                placeholder="Birthday"
+                required
+              /> 
+
+
+              <label> GENDER: </label>
+              <div class="radio-group">
+                <div class="radio-input">
+                  <input 
+                  type="radio" 
+                  id="female" 
+                  name="gender" 
+                  value="female" 
+                  required
+                  />
+                  <label for="female">FEMALE</label>
+                </div>
+
+                <div class="radio-input">
+                  <input 
+                  type="radio" 
+                  id="male" 
+                  name="gender" 
+                  value="male" 
+                  required 
+                  />
+                  <label for="male">MALE</label>
+                </div>
+
+                <div class="radio-input">
+                  <input 
+                  type="radio" 
+                  id="other" 
+                  name="gender" 
+                  value="other" 
+                  />
+                  <label for="other">Other</label>
+                </div>
+              </div>
+              
+              
+
+            
+              <button type="button" onclick="register()">Register</button>
+    
+              <p class="pie">Already have an account?
+        
+                <a href="log.html">Login</a> </p>
+            </form>
+          </div>
+        </div>
+      </div>
+</body>
+</html>

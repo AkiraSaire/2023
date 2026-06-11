@@ -1,0 +1,56 @@
+
+.body {
+	font-size: large;
+	margin: 0;
+    height: 100%;
+    width: 100vw;
+    overflow-x: hidden;
+    font-family: Arial, Helvetica, sans-serif	
+}
+
+.roll {
+	position: absolute;
+	justify-content: space-between;
+}
+
+.goku {
+	
+	text-align: left;
+	width: 50%;
+	margin: 0 auto;
+	display: inline-block;
+	width: 150px;
+}
+
+
+input[type="text"],
+input[type="number"] {
+	width: 200px;
+	padding: 5px;
+	margin-bottom: 10px;
+}
+
+input[type="button"] {
+	padding: 10px;
+	background-color: #4CAF50;
+	color: white;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+input[type="button"]:hover {
+	background-color: #3e8e41;
+}
+
+#payrollResult {
+	position: absolute;
+	justify-content: space-between;
+	text-align: justify;
+    margin-left: 30vw;
+	margin-top: -75vh;
+	padding: 10px;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+	text-align: center;
+}

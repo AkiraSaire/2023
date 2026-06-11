@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>School Login Page</title>
+    <link rel="stylesheet" href="form.css">
+    <link rel="stylesheet" href="responsive.css">
+    <script type="text/javascript" src="wip.js"></script>
+    <script type="text/javascript" src="wap.js"></script>
+    <link rel="icon" href="./pic/mnhs-removebg-preview.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+  </head>
+  <body>
+    <div class="content">
+      <div class="front">
+        <h1 class="tnt">MNHS</h1>
+        <p>
+          The ONE MNHS Learning Model strengthens Malabonian's existing blended learning mode that combines independent online learning at home via the eLMS.
+        </p>
+      </div>
+
+      <div class="container">
+        <div class="con2">
+          <div class="con1">
+            <img src="./pic/mnhs-removebg-preview.png" alt="School Logo" />
+          </div>
+        </div>
+        <div class="poi">
+          <h1>School Login</h1>
+          <form id="login" name="log" method="post">
+            <label for="username">Username</label>
+            <i class="fa-solid fa-user"></i>
+            <input
+              type="email"
+              id="username"
+              name="username"
+              placeholder="Enter your username"
+              required
+              autocomplete="off"
+            />
+            <label for="password">Password</label>
+            <i class="fa-solid fa-lock"></i>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              required
+              placeholder="Enter your password"
+            />
+            <div class="forgot-password">
+              <label for="remember-me"
+                ><input type="checkbox" id="remember-me" name="remember-me" />
+
+                Remember me</label
+              >
+              <a href="forgot.html">Forgot password?</a>
+            </div>
+
+            <button type="submit" value="submit" onclick="redirectToJune()">
+              Login
+            </button>
+
+            <p class="pie">
+              Create an account?
+
+              <a href="cracc.html">Create Account</a>
+            </p>
+
+            <div class="time-and-date">
+              <div id="time"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script>
+    function updateTime() {
+      var currentTime = new Date();
+      var hours = currentTime.getHours();
+      var minutes = currentTime.getMinutes();
+      var seconds = currentTime.getSeconds();
+      var month = currentTime.getMonth() + 1;
+      var day = currentTime.getDate();
+      var year = currentTime.getFullYear();
+
+      var suffix = hours >= 12 ? "PM" : "AM"; // set suffix as AM or PM
+
+      if (hours > 12) {
+        hours -= 12; // convert to 12-hour format
+      }
+
+      if (hours == 0) {
+        hours = 12; // special case for midnight
+      }
+
+      if (minutes < 10) {
+        minutes = "0" + minutes;
+      }
+
+      if (seconds < 10) {
+        seconds = "0" + seconds;
+      }
+
+      var dateString = month + "/" + day + "/" + year;
+      var timeString = hours + ":" + minutes + ":" + seconds + " " + suffix; // add suffix to time string
+
+      var timeDiv = document.getElementById("time");
+      timeDiv.innerHTML =
+        '<i class="fas fa-clock"></i>' +
+        timeString +
+        "&nbsp;&nbsp;&nbsp;" +
+        '<i class="fa-solid fa-calendar-days"></i>' +
+        dateString;
+
+      setTimeout(updateTime, 1000);
+    }
+
+    updateTime();
+  </script>
+</html>

@@ -1,0 +1,188 @@
+table {
+  border-collapse: collapse;
+  width: 99.9%;
+  
+
+}
+::-webkit-scrollbar{
+  width: 0px;
+}
+body {
+    background-image: url('./pic/');
+background-size: cover;
+
+min-height: 100vh;
+background:  linear-gradient( to right top , #32CD32, #326f32);
+
+
+}
+.low {
+  margin: 0px;
+  padding-top: 10vh;
+
+}
+.slip {
+    
+   
+    font-style: bold;
+    font-weight: 700;
+    padding-left: 10px;
+    font-size: bold;
+    border: 5px;
+    color: white;
+    background-color:white;
+    background-color: transparent;
+    display: relative;
+    background-image: url('./pic/');
+}
+.slips {
+    
+   
+    font-style: bold;
+    font-weight: 700;
+    padding-left: 5px;
+    font-size: bold;
+    border: 5px;
+    background-color: rgb(106, 128, 72);
+    color: white;
+    opacity: .9;
+    position: relative;
+    background-image: url('./pic/');
+}
+
+h2 {
+    text-align: left;
+    color: white;
+    margin-left: 30px;
+    padding-top: 10px;
+    font-size: bold;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+th, td {
+  text-align: left;
+  padding: 8px;
+  align-items: center;
+}
+
+th {
+  background-color: green;
+  padding-left: 5px;
+  position: relative;
+
+}
+
+.payslip {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: #f2f2f2;
+  display:grid;
+  display: inline-block;
+
+}
+
+.payslip-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.payslip-header button {
+  margin-left: 10px;
+}
+
+.payslip-content p {
+  margin: 0;
+}
+button[type="button"]
+
+ {
+
+  width: 68%;
+  padding: 5px;
+  color: black;
+  font-style: bold;
+  border: 1px solid green;
+  outline: none;
+  border-bottom: 3px solid #4caf50;
+  margin-bottom: 10px;
+
+  background: white transparent;
+  border-radius: 10px;
+}
+
+
+input[type="text"],
+input[type="number"]
+ {
+  justify-content: left;
+  display: flex;  
+  position: relative;
+  width: 20%;
+  padding: 5px;
+  color: black;
+  font-style: bold;
+  border: 1px solid green;
+  outline: none;
+  border-bottom: 3px solid #4caf50;
+  margin-bottom: 10px;
+  padding-left: 30px;
+  margin-left: 20px;
+  background: white transparent;
+  border-radius: 10px;
+}
+.slip {
+    position: relative;
+    margin: 5px;
+
+    width: 80vw;
+    margin-left: -5px;
+    justify-content: flex;
+    -ms-flex-item-align: center;
+}
+.slips {
+    position: relative;
+    margin: 5px;
+
+    width: 100.4%;
+    margin-left: -5px;
+    justify-content: flex;
+    -ms-flex-item-align: center;
+}
+
+tbody tr:nth-child(even) {
+    background-color: green;
+    color: white;
+    
+}
+.home{
+  color: white;
+  font-size: 40px;
+  position:absolute;
+  padding: 20px;
+  
+  margin-left: 1vw;
+  transition: .8s;
+}
+.home:hover{
+  background-color: rgba(240, 248, 255, 0.488);
+  border-radius: 20px;
+}
+
+button[type="submit"] {
+  color: #fff;
+  background-color: #4caf50;
+  padding: 10px 20px;
+  border-radius:5px;
+  border: 2px solid yellow;
+  cursor: pointer;
+  transition: 0.5s;
+  width: 26%;
+  
+}
+button[type="submit"]:hover {
+  color: black;
+  box-shadow: 0px 0px 5px 2px yellow;
+} 
+
